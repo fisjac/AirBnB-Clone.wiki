@@ -1,1 +1,3 @@
-Welcome to the AirBnB-Clone wiki!
+Welcome to the FlairBnB Wiki!
+
+# [API Documentation]()
