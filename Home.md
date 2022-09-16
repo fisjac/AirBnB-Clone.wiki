@@ -1,3 +1,3 @@
 Welcome to the FlairBnB Wiki!
 
-# [API Documentation]()
+# [API Documentation](/API-DOCUMENTATION)
