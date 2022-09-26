@@ -8,3 +8,7 @@
 - All spots are loaded on the landing page.
 - Existing users can create new spot. Upon submitting a spot with invalid data, the user will be informed about the validations they failed to pass.
 - Existing users can edit or delete their existing spots.
+
+## Reviews
+- A user can leave a single review for listings that (s)he does not own. After leaving a review, the review will be added to the listing
+- Users can edit or delete their reviews.
