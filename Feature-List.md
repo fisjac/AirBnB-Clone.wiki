@@ -11,4 +11,4 @@
 
 ## Reviews
 - A user can leave a single review for listings that (s)he does not own. After leaving a review, the review will be added to the listing
-- Users can edit or delete their reviews.
+- Users can delete their reviews.
